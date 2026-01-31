@@ -1,0 +1,63 @@
+body{
+    width: 100%;
+    height: 100vh;
+    padding: 0%;
+    margin: 0%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background:  hsl(0, 0%, 100%);
+}
+
+.cards{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 1400px;
+    height: 500px;
+    background:  hsl(0, 0%, 100%);
+    gap: 30px;
+    
+}
+.card{
+
+    display: flex;
+    flex-direction: column;
+    width: 350px;
+    height: 250px;
+    border-radius: 10px;
+    background: hsl(0, 0%, 100%);
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+    font-family: "Poppins" ;
+    font-weight: 400;
+    padding : 10px ;
+    color: hsl(234, 12%, 34%);
+    font-size: 15px;
+
+}
+
+#firstcard{   
+    border-top: 4px solid hsl(180, 62%, 55%) ; 
+}
+
+#fourthcard{  
+    border-top:4px solid hsl(212, 86%, 64%);   
+}
+
+
+.verticalcards{
+
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    
+}
+
+#secondcard{   
+    border-top:4px solid hsl(0, 78%, 62%);
+}
+
+#thirdcard{  
+    border-top:4px solid hsl(34, 97%, 64%);
+}
+
